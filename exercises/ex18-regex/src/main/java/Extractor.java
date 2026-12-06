@@ -91,8 +91,8 @@ public class Extractor {
     //       the parenthesised (\d{3}) group — instead of the whole match.
 
     Matcher matcher = COURSE_CODE.matcher(text);
-    while(matcher.find()) {
-      results.add(matcher.group(1));
+    while(matcher.find(1)) {
+      results.add(matcher.group());
     }
     return results;
   }
